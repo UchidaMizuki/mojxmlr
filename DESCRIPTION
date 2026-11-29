@@ -2,7 +2,7 @@ Package: mojxmlr
 Title: Download and Read MOJ XML
 Version: 0.1.0
 Authors@R: 
-    person("Mizuki", "Uchida", , "uchidamizuki@vivaldi.net", role = c("aut", "cre"))
+    person("Mizuki", "Uchida", , "dev@uchidamizuki.com", role = c("aut", "cre"))
 Description: You can download MOJ XML via 'kuwanauchi' and read them as a 'sf' 
     object.
 License: MIT + file LICENSE
